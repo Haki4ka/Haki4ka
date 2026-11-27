@@ -1,10 +1,12 @@
 <div align="center">
 
+![Haki4 avatar](avatar.png)
+
 # Haki4
 
-**Beginning developer Â· Learning in public**
+**Beginning developer |  Learning in public**
 
-[Projects](https://github.com/Haki4ka/haki-projects) Â· [Releases](https://github.com/Haki4ka/haki-projects/releases)
+[Projects](https://github.com/Haki4ka/haki-projects) |  [Releases](https://github.com/Haki4ka/haki-projects/releases)
 
 </div>
 
@@ -25,7 +27,7 @@ Both projects live in [haki-projects](https://github.com/Haki4ka/haki-projects).
 
 ## Toolkit
 
-JavaScript Â· TypeScript Â· Python Â· C++ Â· PowerShell Â· Git Â· Node.js
+JavaScript |  TypeScript |  Python |  C++ |  PowerShell |  Git |  Node.js
 
 Currently learning: Manifest V3 service workers, declarativeNetRequest, rule validation and clean release workflows.
 
