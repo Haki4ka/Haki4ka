@@ -20,8 +20,8 @@ I am at the start of my path in IT and programming. I learn by building small, c
 
 | Project | Description | Built with |
 | --- | --- | --- |
-| **Haki Shield** | Ad blocker for Brave and Chromium: manual network rules, an EasyList-derived filter layer, video-ad protection and Twitch stream hooks. | JavaScript, Manifest V3, Node.js |
-| **Haki OLED Switcher** | One toolbar button for a pure-black Brave theme and separate site darkening, with an editable gray-mode site list. | JavaScript, CSS, Chrome APIs |
+| **Haki Shield** | Ad blocker for Chromium-based browsers: manual network rules, an EasyList-derived filter layer, video-ad protection and Twitch stream hooks. | JavaScript, Manifest V3, Node.js |
+| **Haki OLED Switcher** | One toolbar button for a pure-black browser theme and separate site darkening, with an editable gray-mode site list. Built in Brave. | JavaScript, CSS, Chrome APIs |
 
 Both projects live in [haki-projects](https://github.com/Haki4ka/haki-projects). Releases contain ready-to-load unpacked ZIP files.
 
